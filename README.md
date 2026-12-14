@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**ayeshaak1/ayeshaak1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Ayesha.
 
-Here are some ideas to get you started:
+**Software Engineer · Founder · Builder**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a computer science graduate who enjoys building at the intersection of software engineering, AI and real-world problems.
+
+From co-founding a mental health startup to building business automation systems and experimenting with computer vision, I'm drawn to ideas that can become something useful.
+
+## Selected projects
+
+### [Intersection Intelligence](https://github.com/ayeshaak1/intersection-intelligence)
+
+What if every traffic camera could see the world like a self-driving car?
+
+Transforming ordinary traffic footage into autonomous-driving-inspired perception scenes using computer vision, multi-object tracking and projective geometry.
+
+`Python` `YOLO11n` `ByteTrack` `OpenCV` `React` `TypeScript`
+
+### [Tahfidh](https://github.com/ayeshaak1/tahfidh)
+
+A full-stack application for Quran memorization and progress tracking.
+
+`React` `TypeScript` `Node.js` `Firebase`
+
+### [Sereen](https://github.com/ayeshaak1/sereen-website)
+
+Co-founded a mental health technology startup and led development of its mobile application, integrating AI-powered support and resource discovery.
+
+`Flutter` `Firebase` `OpenAI API`
+
+## Beyond open source
+
+**Vortix Analytics**
+
+Built business automation systems, including a payroll workflow that reduced processing time from 3 hours to 15 minutes.
+
+## My toolkit
+
+**Languages:** Python, TypeScript, JavaScript, SQL, Java
+
+**Development:** React, Next.js, Node.js, Flutter, Firebase
+
+**AI & Engineering:** OpenCV, PyTorch, LLM APIs, agentic workflows, evals, Docker, Git
+
+---
+
+Currently exploring applied AI, agentic systems and intelligent software.
+
+Always interested in building things that matter.
