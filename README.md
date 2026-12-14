@@ -7,7 +7,7 @@ I'm a computer science graduate who enjoys building at the intersection of softw
 
 From co-founding a mental health startup to building business automation systems and experimenting with computer vision, I'm drawn to ideas that can become something useful.
 
-## Selected projects
+## Selected work
 
 ### [Intersection Intelligence](https://github.com/ayeshaak1/intersection-intelligence)
 
@@ -17,29 +17,31 @@ Transforming ordinary traffic footage into autonomous-driving-inspired perceptio
 
 `Python` `YOLO11n` `ByteTrack` `OpenCV` `React` `TypeScript`
 
-### [Tahfidh](https://github.com/ayeshaak1/tahfidh)
+### Tahfidh
 
-A full-stack application for Quran memorization and progress tracking.
+A full-stack application for Quran memorization and progress tracking, integrating Quran.com APIs and Google authentication.
 
-`React` `TypeScript` `Node.js` `Firebase`
+`React` `JavaScript` `Node.js` `PostgreSQL`
 
-### [Sereen](https://github.com/ayeshaak1/sereen-website)
+### Sereen
 
 Co-founded a mental health technology startup and led development of its mobile application, integrating AI-powered support and resource discovery.
 
 `Flutter` `Firebase` `OpenAI API`
 
-## Beyond open source
+[Marketing website repository](https://github.com/ayeshaak1/sereen-website)
 
-**Vortix Analytics**
+### Vortix Analytics
 
 Built business automation systems, including a payroll workflow that reduced processing time from 3 hours to 15 minutes.
+
+`Python` `SQL` `Automation`
 
 ## My toolkit
 
 **Languages:** Python, TypeScript, JavaScript, SQL, Java
 
-**Development:** React, Next.js, Node.js, Flutter, Firebase
+**Development:** React, Next.js, Node.js, Flutter, Firebase, PostgreSQL
 
 **AI & Engineering:** OpenCV, PyTorch, LLM APIs, agentic workflows, evals, Docker, Git
 
