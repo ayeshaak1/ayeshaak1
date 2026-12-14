@@ -18,6 +18,7 @@ Transforming ordinary traffic footage into autonomous-driving-inspired perceptio
 `Python` `YOLO11n` `ByteTrack` `OpenCV` `React` `TypeScript`
 
 ### Tahfidh
+[Website](https://tahfidh.netlify.app/)
 
 A full-stack application for Quran memorization and progress tracking, integrating Quran.com APIs and Google authentication.
 
