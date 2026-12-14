@@ -9,7 +9,8 @@ From co-founding a mental health startup to building business automation systems
 
 ## Selected work
 
-### [Intersection Intelligence](https://github.com/ayeshaak1/intersection-intelligence)
+### 1. Intersection Intelligence
+[Repo](https://github.com/ayeshaak1/intersection-intelligence)
 
 What if every traffic camera could see the world like a self-driving car?
 
@@ -17,14 +18,14 @@ Transforming ordinary traffic footage into autonomous-driving-inspired perceptio
 
 `Python` `YOLO11n` `ByteTrack` `OpenCV` `React` `TypeScript`
 
-### Tahfidh
+### 2. Tahfidh
 [Website](https://tahfidh.netlify.app/)
 
 A full-stack application for Quran memorization and progress tracking, integrating Quran.com APIs and Google authentication.
 
 `React` `JavaScript` `Node.js` `PostgreSQL`
 
-### Sereen
+### 3. Sereen
 
 Co-founded a mental health technology startup and led development of its mobile application, integrating AI-powered support and resource discovery.
 
